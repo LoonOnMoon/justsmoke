@@ -1,0 +1,13 @@
+{
+  "itemGroup.justsmoke": "Example Mod Tab",
+  "block.justsmoke.example_block": "Example Block",
+  "item.justsmoke.example_item": "Example Item",
+
+  "justsmoke.configuration.title": "Just Smoke Configs",
+  "justsmoke.configuration.section.justsmoke.common.toml": "Just Smoke Configs",
+  "justsmoke.configuration.section.justsmoke.common.toml.title": "Just Smoke Configs",
+  "justsmoke.configuration.items": "Item List",
+  "justsmoke.configuration.logDirtBlock": "Log Dirt Block",
+  "justsmoke.configuration.magicNumberIntroduction": "Magic Number Text",
+  "justsmoke.configuration.magicNumber": "Magic Number"
+}
