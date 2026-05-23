@@ -1,7 +1,7 @@
 {
-  "itemGroup.justsmoke": "Example Mod Tab",
+  "itemGroup.justsmoke": "Just Smoke",
   "block.justsmoke.example_block": "Example Block",
-  "item.justsmoke.example_item": "Example Item",
+  "item.justsmoke.cigarette": "Cigarette",
 
   "justsmoke.configuration.title": "Just Smoke Configs",
   "justsmoke.configuration.section.justsmoke.common.toml": "Just Smoke Configs",
