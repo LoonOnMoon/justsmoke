@@ -1,6 +1,14 @@
 {
-  "parent": "minecraft:item/handheld",
+  "parent": "minecraft:item/generated",
   "textures": {
     "layer0": "justsmoke:item/cigarette_2d"
-  }
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "damaged": 1
+      },
+      "model": "justsmoke:item/white_filter_white_wrap_2d"
+    }
+  ]
 }

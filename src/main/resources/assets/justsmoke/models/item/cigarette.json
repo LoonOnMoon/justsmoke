@@ -1,5 +1,5 @@
 {
-  "parent": "minecraft:item/handheld",
+  "parent": "minecraft:item/generated",
   "loader": "neoforge:separate_transforms",
   "base": {
     "parent": "justsmoke:item/cigarette_3d"
