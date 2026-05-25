@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "justsmoke:item/filter_black",
+    "layer1": "justsmoke:item/wrap_black"
+  }
+}

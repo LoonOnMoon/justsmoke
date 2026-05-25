@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:item/generated",
+  "loader": "neoforge:separate_transforms",
+  "base": {
+    "parent": "justsmoke:item/cigarette_3d"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "justsmoke:item/filter_orange_wrap_white_2d"
+    }
+  }
+}

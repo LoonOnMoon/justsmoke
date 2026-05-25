@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "justsmoke:item/filter_black",
+    "layer1": "justsmoke:item/wrap_white"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "justsmoke:wrap": 0.15
+      },
+      "model": "justsmoke:item/wrap_black_filter_black"
+    }
+  ]
+}

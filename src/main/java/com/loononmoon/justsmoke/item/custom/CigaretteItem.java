@@ -1,5 +1,6 @@
 package com.loononmoon.justsmoke.item.custom;
 
+import com.loononmoon.justsmoke.component.JustSmokeDataComponents;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
@@ -16,18 +17,14 @@ public class CigaretteItem extends Item {
         super(properties);
     }
     @Override
-    public InteractionResult useOn(UseOnContext context) {
-        Level level = context.getLevel();
-
-        if(!level.isClientSide()) {
-            context.getItemInHand().hurtAndBreak(1, ((ServerLevel) level), context.getPlayer(),
-                    item -> context.getPlayer().onEquippedItemBroken(item, EquipmentSlot.MAINHAND));
-
-
-            //context.getItemInHand().set(ModDataComponents.COORDINATES, context.getClickedPos());
-        }
-
-
-        return InteractionResult.SUCCESS;
+    public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand usedHand) {
+        var item = player.getItemInHand(usedHand);
+        var puffs = item.get(JustSmokeDataComponents.PUFFS);
+        if (puffs == null)
+            puffs = 0.01f;
+        else if (puffs <= 1f)
+            puffs += 0.01f;
+        item.set(JustSmokeDataComponents.PUFFS, puffs);
+        return super.use(level, player, usedHand);
     }
 }

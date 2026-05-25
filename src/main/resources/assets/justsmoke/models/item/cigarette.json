@@ -1,12 +1,34 @@
 {
   "parent": "minecraft:item/generated",
-  "loader": "neoforge:separate_transforms",
-  "base": {
-    "parent": "justsmoke:item/cigarette_3d"
+  "textures": {
+    "layer0": "justsmoke:item/filter_orange",
+    "layer1": "justsmoke:item/wrap_white"
   },
-  "perspectives": {
-    "gui": {
-      "parent": "justsmoke:item/cigarette_2d"
+  "overrides": [
+    {
+      "predicate": {
+        "justsmoke:filter": 0
+      },
+      "model": "justsmoke:item/filter_white"
+    },
+    {
+      "predicate": {
+        "justsmoke:filter": 0.01
+      },
+      "model": "justsmoke:item/filter_orange"
+    },
+    {
+      "predicate": {
+        "justsmoke:filter": 0.15
+      },
+      "model": "justsmoke:item/filter_black"
+    },
+    {
+      "predicate": {
+        "justsmoke:filter": 0.15,
+        "justsmoke:wrap": 0.15
+      },
+      "model": "justsmoke:item/wrap_black_filter_black"
     }
-  }
+  ]
 }

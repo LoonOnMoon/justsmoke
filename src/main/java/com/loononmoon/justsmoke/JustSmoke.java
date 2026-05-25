@@ -1,5 +1,6 @@
 package com.loononmoon.justsmoke;
 
+import com.loononmoon.justsmoke.component.JustSmokeDataComponents;
 import com.loononmoon.justsmoke.item.JustSmokeCreativeModeTabs;
 import com.loononmoon.justsmoke.item.JustSmokeItems;
 import com.loononmoon.justsmoke.util.JustSmokeItemProperties;
@@ -57,7 +58,7 @@ public class JustSmoke {
 
         JustSmokeItems.register(modEventBus);
 
-        //ModDataComponents.register(modEventBus);
+        JustSmokeDataComponents.register(modEventBus);
 
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);
